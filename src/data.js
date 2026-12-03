@@ -294,6 +294,27 @@ export const projects = [
 ];
 
 // Diambil dari CV (public/assets/cv.pdf), urut dari yang terbaru. points & tags boleh dikosongkan.
+// Publikasi ilmiah (tampil di bagian Experience, di atas timeline). Sumber: BibTeX dari IEEE Xplore.
+// me = nama penulis yang ditebalkan. summary disusun dari judul & keyword penulis (bukan dari abstrak).
+export const publications = [
+  {
+    publisher: "IEEE",
+    title: "Continual Learning in Deep Neural Networks: Addressing Catastrophic Forgetting through Modern Approaches",
+    authors: ["Jason Nathaniel Prijatno", "Naufal Maulana Ichlas", "Yupriando", "Hidayaturrahman", "Satriadi Putra Santika"],
+    me: "Yupriando",
+    venue: "2026 10th International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)",
+    venueShort: "ICITISEE 2026",
+    location: "Yogyakarta, Indonesia",
+    year: 2026,
+    pages: "60–65",
+    doi: "10.1109/ICITISEE73069.2026.11804242",
+    url: "https://ieeexplore.ieee.org/document/11804242",
+    summary:
+      "How deep neural networks can keep learning new data without forgetting what they learned before, looking at modern approaches such as Elastic Weight Consolidation and Experience Replay and the stability–plasticity trade-off in domain-incremental learning.",
+    tags: ["Continual Learning", "Catastrophic Forgetting", "Elastic Weight Consolidation", "Experience Replay", "Deep Learning"],
+  },
+];
+
 export const experiences = [
   {
     date: "2026 — Present",
