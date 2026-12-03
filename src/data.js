@@ -16,6 +16,8 @@ export const profile = {
   roles: ["Software Developer", "IT Student", "Problem Solver", "Bug Fisher"],
   // satu baris jelas untuk recruiter (tampil di bawah tagline hero)
   headline: "Computer Science student at BINUS University · building web, mobile & backend apps · open to internships",
+  // tambahan di akhir headline, berupa link ke kartu publikasi (bagian Experience)
+  headlineLink: { text: "IEEE-published researcher", href: "#publications" },
   heroDesc:
     "Just chilling out at sea, fishing for bugs. Want to get to know me better? Dive in with me.",
   facts: [

@@ -86,6 +86,7 @@
 
 /* ---------- publikasi ilmiah (di atas timeline) ---------- */
 .pubs {
+  scroll-margin-top: calc(var(--nav-h) + 24px);
   display: grid;
   gap: 16px;
   margin-bottom: 28px;

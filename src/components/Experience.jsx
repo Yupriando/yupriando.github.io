@@ -17,7 +17,7 @@ export default function Experience() {
         <SectionHead idx="04" zone="abyssopelagic_zone · 6,000 m" note="pitch black, your cursor is now a flashlight" title="Experience" />
 
         {publications.length > 0 && (
-          <div className="pubs">
+          <div className="pubs" id="publications">
             <h3 className="pubs-head mono">
               <Icon name="file" /> Publications
             </h3>

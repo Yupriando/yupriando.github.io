@@ -131,6 +131,14 @@ export default function Hero() {
         </motion.p>
         <motion.p className="hero-headline" {...fadeUp(1.3)}>
           {profile.headline}
+          {profile.headlineLink && (
+            <>
+              {' · '}
+              <a className="hero-headline-link" href={profile.headlineLink.href}>
+                {profile.headlineLink.text}
+              </a>
+            </>
+          )}
         </motion.p>
         <motion.p className="hero-desc" {...fadeUp(1.4)}>
           {profile.heroDesc}
