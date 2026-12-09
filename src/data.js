@@ -55,22 +55,22 @@ export const skillGroups = [
     icon: "code",
     name: "Languages",
     items: [
-      ["JavaScript", 70],
-      ["TypeScript", 60],
       ["Dart", 70],
-      ["Python", 65],
-      ["Java", 55],
-      ["C++", 55],
+      ["JavaScript", 50],
+      ["Python", 50],
+      ["Java", 50],
+      ["TypeScript", 45],
+      ["C++", 45],
     ],
   },
   {
     icon: "server",
     name: "Backend",
     items: [
-      ["Node.js / Express", 70],
-      ["NestJS", 60],
-      ["REST API & Swagger", 70],
-      ["Socket.IO", 55],
+      ["REST API & Swagger", 55],
+      ["Node.js / Express", 50],
+      ["NestJS", 45],
+      ["Socket.IO", 45],
     ],
   },
   {
@@ -78,9 +78,9 @@ export const skillGroups = [
     name: "Database & Cloud",
     items: [
       ["MySQL", 70],
-      ["PostgreSQL / Supabase", 65],
-      ["Prisma", 55],
+      ["PostgreSQL / Supabase", 70],
       ["Vercel", 65],
+      ["Prisma", 50],
     ],
   },
   {
@@ -89,15 +89,15 @@ export const skillGroups = [
     items: [
       ["Flutter", 75],
       ["Android Studio", 70],
-      ["Unity (C#)", 60],
+      ["Unity (C#)", 50],
     ],
   },
   {
     icon: "monitor",
     name: "Frontend",
     items: [
-      ["HTML & CSS", 70],
-      ["React", 50],
+      ["HTML & CSS", 55],
+      ["React", 35],
     ],
   },
   {
@@ -105,8 +105,8 @@ export const skillGroups = [
     icon: "toolbox",
     name: "Tools & More",
     items: [
-      ["Git & GitHub", 80],
-      ["Figma (UI/UX)", 75],
+      ["Git & GitHub", 70],
+      ["Figma (UI/UX)", 70],
     ],
   },
 ];
