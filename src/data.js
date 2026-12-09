@@ -15,7 +15,8 @@ export const profile = {
   cv: "assets/cv.pdf", // file CV ada di public/assets/cv.pdf
   roles: ["Software Developer", "IT Student", "Problem Solver", "Bug Fisher"],
   // satu baris jelas untuk recruiter (tampil di bawah tagline hero)
-  headline: "Computer Science student at BINUS University · building web, mobile & backend apps · open to internships",
+  headline:
+    "Computer Science student at BINUS University · building web, mobile & backend apps · open to internships",
   // tambahan di akhir headline, berupa link ke kartu publikasi (bagian Experience)
   headlineLink: { text: "IEEE-published researcher", href: "#publications" },
   heroDesc:
@@ -128,11 +129,7 @@ export const sonarBlips = [
 ];
 
 // TypeScript & Flutter dipindah ke kartu skill karena sudah dipakai di proyek
-export const learning = [
-  "Next.js",
-  "Cloud (AWS)",
-  "IoT / ESP32",
-];
+export const learning = ["Android Studio", "IoT / ESP32"];
 
 export const projectFilters = [
   ["all", "All"],
@@ -183,11 +180,13 @@ export const projects = [
       real: {
         img: "assets/proyek/hapki-snap-event.webp",
         alt: "The real HapkiSnap wall at Hapkido Gathering 2026, guest faces and names blurred",
-        caption: "Hapkido Gathering 2026 · 25 Oct 2026 · 127 photos posted by guests (faces & names blurred for privacy)",
+        caption:
+          "Hapkido Gathering 2026 · 25 Oct 2026 · 127 photos posted by guests (faces & names blurred for privacy)",
         url: "https://hapki-snap.vercel.app/", // web asli yang dipakai tamu di acara
       },
     },
-    demoNote: "Used for real at hapki-snap.vercel.app during Hapkido Gathering 2026 (127 photos, see \"Real event\"). Try it: check in, snap a photo and post it, it lands on the big screen. Demo mode, photos stay in your browser.",
+    demoNote:
+      'Used for real at hapki-snap.vercel.app during Hapkido Gathering 2026 (127 photos, see "Real event"). Try it: check in, snap a photo and post it, it lands on the big screen. Demo mode, photos stay in your browser.',
   },
   {
     repo: "BulkIn",
@@ -301,10 +300,18 @@ export const projects = [
 export const publications = [
   {
     publisher: "IEEE",
-    title: "Continual Learning in Deep Neural Networks: Addressing Catastrophic Forgetting through Modern Approaches",
-    authors: ["Jason Nathaniel Prijatno", "Naufal Maulana Ichlas", "Yupriando", "Hidayaturrahman", "Satriadi Putra Santika"],
+    title:
+      "Continual Learning in Deep Neural Networks: Addressing Catastrophic Forgetting through Modern Approaches",
+    authors: [
+      "Jason Nathaniel Prijatno",
+      "Naufal Maulana Ichlas",
+      "Yupriando",
+      "Hidayaturrahman",
+      "Satriadi Putra Santika",
+    ],
     me: "Yupriando",
-    venue: "2026 10th International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)",
+    venue:
+      "2026 10th International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)",
     venueShort: "ICITISEE 2026",
     location: "Yogyakarta, Indonesia",
     year: 2026,
@@ -313,7 +320,13 @@ export const publications = [
     url: "https://ieeexplore.ieee.org/document/11804242",
     summary:
       "How deep neural networks can keep learning new data without forgetting what they learned before, looking at modern approaches such as Elastic Weight Consolidation and Experience Replay and the stability–plasticity trade-off in domain-incremental learning.",
-    tags: ["Continual Learning", "Catastrophic Forgetting", "Elastic Weight Consolidation", "Experience Replay", "Deep Learning"],
+    tags: [
+      "Continual Learning",
+      "Catastrophic Forgetting",
+      "Elastic Weight Consolidation",
+      "Experience Replay",
+      "Deep Learning",
+    ],
   },
 ];
 
@@ -352,7 +365,9 @@ export const experiences = [
     date: "2024 — Present",
     role: "Bachelor of Computer Science",
     at: "BINUS University",
-    points: ["Relevant coursework: Programming, Data Structures, Database Systems, and Software Engineering."],
+    points: [
+      "Relevant coursework: Programming, Data Structures, Database Systems, and Software Engineering.",
+    ],
   },
   {
     date: "2023 — 2024",
@@ -378,7 +393,9 @@ export const experiences = [
     date: "2021 — 2024",
     role: "Computer and Network Engineering",
     at: "SMK Negeri 1 Tanjungpinang",
-    points: ["Studied computer hardware, networking fundamentals, operating systems, and IT troubleshooting."],
+    points: [
+      "Studied computer hardware, networking fundamentals, operating systems, and IT troubleshooting.",
+    ],
   },
 ];
 
