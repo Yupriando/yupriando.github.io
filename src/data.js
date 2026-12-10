@@ -59,9 +59,9 @@ export const skillGroups = [
       ["Dart", 70],
       ["JavaScript", 50],
       ["Python", 50],
-      ["Java", 50],
-      ["TypeScript", 45],
-      ["C++", 45],
+      ["Java", 60],
+      ["TypeScript", 35],
+      ["C++", 35],
     ],
   },
   {
@@ -79,9 +79,9 @@ export const skillGroups = [
     name: "Database & Cloud",
     items: [
       ["MySQL", 70],
-      ["PostgreSQL / Supabase", 70],
+      ["PostgreSQL / Supabase", 50],
       ["Vercel", 65],
-      ["Prisma", 50],
+      ["Prisma", 30],
     ],
   },
   {
@@ -98,7 +98,7 @@ export const skillGroups = [
     name: "Frontend",
     items: [
       ["HTML & CSS", 55],
-      ["React", 35],
+      ["React", 5],
     ],
   },
   {
